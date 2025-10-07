@@ -1230,6 +1230,10 @@ where
 
     #[allow(clippy::type_complexity)]
     /// Convert the graph into a vector of Nodes and a vector of Edges
+    /// 
+    /// `NodeIndex` can be converted into an `usize` by calling [`NodeIndex::index`],
+    /// which corresponds to that nodes index in the new `Vec`,
+    /// and likewise for edges
     pub fn into_nodes_edges(self) -> (Vec<Node<N, Ix>>, Vec<Edge<E, Ix>>) {
         (self.nodes, self.edges)
     }
